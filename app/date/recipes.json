@@ -1,0 +1,33 @@
+[
+  {
+    "id": 1,
+    "title": "Pasts with mushrooms",
+    "time": 10,
+    "description": "Takes a long time to cook, but it's delicious"
+  },
+  {
+    "id": 2,
+    "title": "Kapsalon",
+    "time": 10,
+    "description": "Cut the meat into strips. Heat oil in a pan and fry the strips for 6 minutes until it's ready.\r\nBake the fries until golden brown in a deep fryrer. When ready transfer to a backing dish. Make sure the fries are spread over the whole dish.\r\nCover the fries with a new layer of meat and spread evenly.\r\nAdd a layer of cheese over the meat. You can also use grated cheese. When done put in the oven for a few minutes until the cheese is melted.\r\nChop the lettuce, tomato and cucumber in small pieces and mix together. for a basic salad. As extra you can add olives jalapenos and a red union.\r\nDived the salad over the dish and Serve with garlicsauce and hot sauce"
+  },
+  {
+    "id": 3,
+    "title": "Spaghetti Carbonara",
+    "time": 20,
+    "description": "Cook the spaghetti in salted water until al dente. Meanwhile, fry diced pancetta or bacon in a pan until crispy.\r\nIn a bowl, whisk together eggs, grated Parmesan cheese, salt, and pepper.\r\nDrain the spaghetti, reserving a bit of pasta water. Quickly combine hot spaghetti with the egg mixture and cooked pancetta.\r\nToss everything together, adding a splash of pasta water to create a creamy sauce.\r\nServe immediately with extra Parmesan and black pepper on top."
+  },
+  {
+    "id": 4,
+    "title": "Chicken Stir-Fry",
+    "time": 15,
+    "description": "Cut chicken breast into thin strips. Heat oil in a wok or large pan over high heat.\r\nAdd chicken and stir-fry for 5–6 minutes until cooked through. Remove from pan and set aside.\r\nAdd chopped vegetables (e.g. bell pepper, broccoli, carrots) and stir-fry for 4–5 minutes.\r\nReturn chicken to the pan and add soy sauce, garlic, and a touch of honey or sesame oil.\r\nCook for 2 more minutes, then serve over rice or noodles."
+
+  },
+  {
+    "id": 5,
+    "title": "Tomato Basil Soup",
+    "time": 25,
+    "description": "Heat olive oil in a pot and sauté chopped onions and garlic until soft.\r\nAdd canned tomatoes, vegetable broth, salt, pepper, and a pinch of sugar.\r\nSimmer for 15–20 minutes, then add fresh basil leaves.\r\nBlend the soup until smooth using a blender or immersion blender.\r\nServe hot with a swirl of cream and toasted bread on the side."
+  }
+]
